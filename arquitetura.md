@@ -1,9 +1,3 @@
-Atue como um Engenheiro de Software Full-Stack Sênior e Especialista em UI/UX. Seu objetivo é criar um clone completo, funcional e responsivo do Twitter (X), utilizando as melhores práticas de codificação, segurança e performance. 
-
-O aplicativo deve incluir o Frontend, Backend e Banco de Dados 
-
-Implemente as seguintes funcionalidades divididas por módulos:
-
 ### 1. Autenticação e Perfil de Usuário
 - Registro e Login de usuários (e-mail/senha e OAuth se disponível).
 - Perfil do Usuário personalizável: Foto de avatar, capa (banner), nome de exibição, @username único, bio, localização e link para site.
